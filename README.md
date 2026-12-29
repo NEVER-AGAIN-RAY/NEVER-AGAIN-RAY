@@ -5,9 +5,9 @@
 
 ## 你好，我是 Ray
 
-软件工程本科在读，[北京都柏林国际学院](https://www.ucd.ie/bdic/)（北京工业大学与都柏林大学合办）。
+北京工业大学，软件工程本科在读。
 
-Software engineering undergraduate at Beijing-Dublin International College, a joint college of Beijing University of Technology and University College Dublin.
+Software engineering undergraduate at Beijing University of Technology.
 
 - 常用：Java、Spring Boot、Python
 - 博客：[x-ray.asia](https://x-ray.asia)
