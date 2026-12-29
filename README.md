@@ -5,9 +5,9 @@
 
 ## 你好，我是 Ray
 
-北京工业大学，软件工程本科在读。
+北京工业大学。用 Claude Code、Codex 和 T3 Code 做开发，熟练掌握多智能体编排。
 
-Software engineering undergraduate at Beijing University of Technology.
+Beijing University of Technology. I build with Claude Code, Codex and T3 Code, and orchestrate multi-agent workflows.
 
-- 常用：Java、Spring Boot、Python
+- 技术栈：Java、C++、Scala、Python、Spring Boot
 - 博客：[x-ray.asia](https://x-ray.asia)
