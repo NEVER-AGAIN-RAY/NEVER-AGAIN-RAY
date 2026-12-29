@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 260" fill="none" role="img" aria-label="一条分支从主干分出，几次提交后合并回主干">
-<defs><linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="0"><stop offset="0" stop-color="#656c76" stop-opacity="0"/><stop offset=".07" stop-color="#656c76"/><stop offset=".93" stop-color="#656c76"/><stop offset="1" stop-color="#656c76" stop-opacity="0"/></linearGradient></defs>
-<g stroke="#2f3742" stroke-width="6"><path d="M90 136C161.5 136 148.5 72 220 72H430C501.5 72 488.5 136 560 136"/><path d="M380 136C451.5 136 438.5 28 510 28H850C921.5 28 908.5 136 980 136"/><path d="M250 136C321.5 136 308.5 204 380 204H510C581.5 204 568.5 136 640 136"/><path d="M1090 136C1161.5 136 1148.5 72 1220 72H1410C1481.5 72 1468.5 136 1540 136"/></g>
-<g fill="#2f3742"><circle cx="260" cy="72" r="11"/><circle cx="360" cy="72" r="11"/><circle cx="560" cy="28" r="11"/><circle cx="690" cy="28" r="11"/><circle cx="820" cy="28" r="11"/><circle cx="420" cy="204" r="11"/><circle cx="1270" cy="72" r="11"/><circle cx="1370" cy="72" r="11"/></g>
-<rect x="0" y="133" width="1600" height="6" fill="url(#f)"/>
-<g fill="#656c76"><circle cx="250" cy="136" r="11"/><circle cx="380" cy="136" r="11"/><circle cx="560" cy="136" r="11"/><circle cx="640" cy="136" r="11"/><circle cx="720" cy="136" r="11"/><circle cx="980" cy="136" r="11"/><circle cx="1090" cy="136" r="11"/></g>
-<path d="M720 136C791.5 136 778.5 204 850 204H1160C1231.5 204 1218.5 136 1290 136" stroke="#3fb950" stroke-width="8"/>
-<g fill="#3fb950"><circle cx="890" cy="204" r="14"/><circle cx="1000" cy="204" r="14"/><circle cx="1110" cy="204" r="14"/><circle cx="1290" cy="136" r="19"/></g>
-</svg>
