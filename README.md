@@ -3,11 +3,10 @@
   <img src="assets/header-light.svg" width="100%" alt="一条分支从主干分出，几次提交后合并回主干">
 </picture>
 
-## 你好，我是 Ray
+## Lei Yurun
 
-北京工业大学。用 Claude Code、Codex 和 T3 Code 做开发，熟练掌握多智能体编排。
+北京工业大学
 
-Beijing University of Technology. I build with Claude Code, Codex and T3 Code, and orchestrate multi-agent workflows.
-
-- 技术栈：Java、C++、Scala、Python、Spring Boot
-- 博客：[x-ray.asia](https://x-ray.asia)
+- **AI 编程**：Claude Code、Codex、T3 Code，多智能体编排
+- **技术栈**：Java、C++、Scala、Python、Spring Boot
+- **博客**：[x-ray.asia](https://x-ray.asia)
